@@ -1,0 +1,159 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: radial-gradient(circle at 15% 20%, rgba(37, 244, 238, 0.14), transparent 40%),
+              radial-gradient(circle at 85% 80%, rgba(254, 44, 85, 0.16), transparent 45%),
+              #09090b;
+  color: #fafafa;
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.shell {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100vh;
+  padding: 48px 64px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo-wrap {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+.tiktok-badge {
+  width: 68px;
+  height: 68px;
+  border-radius: 20px;
+  background: #111115;
+  border: 2px solid rgba(255, 255, 255, 0.15);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 38px;
+  font-weight: 900;
+  color: #fff;
+  text-shadow: -3px -2px 0 #25f4ee, 3px 2px 0 #fe2c55;
+}
+
+h1 {
+  font-size: 42px;
+  font-weight: 800;
+}
+
+.header p {
+  font-size: 20px;
+  color: #a1a1aa;
+  margin-top: 6px;
+}
+
+.auto-banner {
+  background: rgba(254, 44, 85, 0.22);
+  border: 2px solid #fe2c55;
+  padding: 12px 22px;
+  border-radius: 999px;
+  font-size: 19px;
+  font-weight: 600;
+}
+
+.hidden {
+  display: none;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 28px;
+  margin: 24px 0;
+}
+
+.tile {
+  background: rgba(255, 255, 255, 0.05);
+  border: 3px solid rgba(255, 255, 255, 0.12);
+  border-radius: 24px;
+  padding: 36px;
+  text-align: left;
+  color: #fff;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  transition: transform 0.14s ease, border-color 0.14s ease, background 0.14s ease;
+}
+
+.tile strong {
+  font-size: 30px;
+}
+
+.tile small {
+  font-size: 19px;
+  color: #d4d4d8;
+  line-height: 1.4;
+}
+
+.pill {
+  display: inline-block;
+  width: fit-content;
+  font-size: 14px;
+  font-weight: 800;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.14);
+  letter-spacing: 0.6px;
+}
+
+.pill.cyan {
+  background: #25f4ee;
+  color: #09090b;
+}
+
+.pill.pink {
+  background: #fe2c55;
+  color: #fff;
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  padding-top: 22px;
+}
+
+.toggle-btn {
+  background: rgba(255, 255, 255, 0.08);
+  border: 2px solid rgba(255, 255, 255, 0.16);
+  border-radius: 14px;
+  color: #fff;
+  padding: 14px 24px;
+  font-size: 19px;
+  cursor: pointer;
+}
+
+.tips {
+  font-size: 18px;
+  color: #a1a1aa;
+}
+
+.focusable:focus,
+.focusable.is-focused {
+  outline: none;
+  border-color: #25f4ee;
+  background: rgba(37, 244, 238, 0.14);
+  transform: scale(1.025);
+  box-shadow: 0 0 30px rgba(254, 44, 85, 0.28);
+}

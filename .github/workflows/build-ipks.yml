@@ -1,0 +1,24 @@
+name: Build webOS IPK Packages
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Build IPKs and verify repo.json
+        run: |
+          node scripts/build-ipks.mjs
+          ls -lh releases/
+          node -e "JSON.parse(require('fs').readFileSync('repo.json','utf8')); console.log('repo.json OK');"

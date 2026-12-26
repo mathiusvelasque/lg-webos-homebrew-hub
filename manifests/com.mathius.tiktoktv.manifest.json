@@ -1,0 +1,15 @@
+{
+  "id": "com.mathius.tiktoktv",
+  "version": "1.0.0",
+  "type": "web",
+  "title": "TikTok TV Hub",
+  "appDescription": "Acceso rápido a TikTok en televisores LG webOS con navegación adaptada para control remoto.",
+  "iconUri": "https://mathiusvelasque.github.io/lg-webos-homebrew-hub/icons/com.mathius.tiktoktv.png",
+  "sourceUrl": "https://github.com/mathiusvelasque/lg-webos-homebrew-hub",
+  "rootRequired": false,
+  "ipkUrl": "https://github.com/mathiusvelasque/lg-webos-homebrew-hub/releases/download/v1.0.0/com.mathius.tiktoktv_1.0.0_all.ipk",
+  "ipkHash": {
+    "sha256": "3b0b412fdc17dabe89cc451a5ed4fbba2a08cff85adf4e67f67abf15a98c8654"
+  },
+  "ipkSize": 5058
+}

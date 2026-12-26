@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pluto TV Hub - LG webOS</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <span class="logo-dot"></span>
+        <div>
+          <h1>Pluto TV Hub</h1>
+          <p class="subtitle">LG webOS • Acceso Web por Región + Reproductor IPTV M3U</p>
+        </div>
+      </div>
+      <div class="remote-hint">
+        <span>▲▼◄► Navegar</span>
+        <span>OK Seleccionar</span>
+        <span>BACK Volver</span>
+      </div>
+    </header>
+
+    <main id="home-view" class="main-grid">
+      <section class="panel">
+        <h2>🌐 Abrir Pluto TV Web (Oficial)</h2>
+        <p class="panel-desc">Abre Pluto TV directamente en pantalla completa sin depender de la región de tu LG Content Store.</p>
+        <div class="card-grid">
+          <button class="focusable card accent-yellow" data-action="web" data-url="https://pluto.tv/latam/live-tv">
+            <span class="card-tag">LATAM / PERÚ</span>
+            <strong>Pluto TV Latinoamérica</strong>
+            <small>Canales en vivo y películas en español latino</small>
+          </button>
+          <button class="focusable card" data-action="web" data-url="https://pluto.tv/es/live-tv">
+            <span class="card-tag">ESPAÑA</span>
+            <strong>Pluto TV España</strong>
+            <small>Catálogo oficial de canales en vivo de España</small>
+          </button>
+          <button class="focusable card" data-action="web" data-url="https://pluto.tv/us/live-tv">
+            <span class="card-tag">USA</span>
+            <strong>Pluto TV Estados Unidos</strong>
+            <small>Canales en inglés y deportes gratis</small>
+          </button>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h2>📡 Modo IPTV Integrado (Listas M3U en Vivo)</h2>
+        <p class="panel-desc">Reproduce canales de Pluto TV con interfaz ligera pensada para control remoto (HLS nativo webOS).</p>
+        <div class="card-grid">
+          <button class="focusable card accent-cyan" data-action="iptv" data-region="mx" data-label="Pluto TV LatAm / México">
+            <span class="card-tag">M3U EN VIVO</span>
+            <strong>IPTV Latinoamérica</strong>
+            <small>Lista pública autoactualizable en español</small>
+          </button>
+          <button class="focusable card" data-action="iptv" data-region="es" data-label="Pluto TV España">
+            <span class="card-tag">M3U EN VIVO</span>
+            <strong>IPTV España</strong>
+            <small>Canales gratuitos de Pluto TV España</small>
+          </button>
+          <button class="focusable card" data-action="iptv" data-region="us" data-label="Pluto TV USA">
+            <span class="card-tag">M3U EN VIVO</span>
+            <strong>IPTV Estados Unidos</strong>
+            <small>Lista completa de canales en inglés</small>
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <section id="iptv-view" class="iptv-layout hidden">
+      <aside class="channel-sidebar">
+        <div class="sidebar-header">
+          <button id="btn-back-home" class="focusable btn-small">← Inicio</button>
+          <h2 id="iptv-region-title">Canales</h2>
+        </div>
+        <div id="channel-status" class="status-text">Cargando lista M3U...</div>
+        <div id="channel-list" class="channel-list"></div>
+      </aside>
+      <div class="player-stage">
+        <video id="video-player" controls autoplay playsinline></video>
+        <div class="now-playing">
+          <div id="now-playing-title">Selecciona un canal con ▲▼ y presiona OK</div>
+          <div id="now-playing-group" class="now-playing-group">Usa botón BACK para volver al menú principal</div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

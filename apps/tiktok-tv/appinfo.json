@@ -1,0 +1,16 @@
+{
+  "id": "com.mathius.tiktoktv",
+  "version": "1.0.0",
+  "vendor": "mathiusvelasque",
+  "type": "web",
+  "main": "index.html",
+  "title": "TikTok TV Hub",
+  "appDescription": "Acceso rápido a TikTok en televisores LG webOS con navegación adaptada para control remoto.",
+  "icon": "icon.png",
+  "largeIcon": "largeIcon.png",
+  "bgColor": "#09090b",
+  "iconColor": "#fe2c55",
+  "resolution": "1920x1080",
+  "disableBackHistoryAPI": true,
+  "handlesRelaunch": false
+}

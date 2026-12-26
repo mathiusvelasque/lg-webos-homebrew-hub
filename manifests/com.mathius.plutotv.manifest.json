@@ -1,0 +1,15 @@
+{
+  "id": "com.mathius.plutotv",
+  "version": "1.0.0",
+  "type": "web",
+  "title": "Pluto TV Hub",
+  "appDescription": "Pluto TV para LG webOS: acceso directo por región (LatAm, España, USA) y reproductor IPTV M3U integrado.",
+  "iconUri": "https://mathiusvelasque.github.io/lg-webos-homebrew-hub/icons/com.mathius.plutotv.png",
+  "sourceUrl": "https://github.com/mathiusvelasque/lg-webos-homebrew-hub",
+  "rootRequired": false,
+  "ipkUrl": "https://github.com/mathiusvelasque/lg-webos-homebrew-hub/releases/download/v1.0.0/com.mathius.plutotv_1.0.0_all.ipk",
+  "ipkHash": {
+    "sha256": "b063ec8a36bacdf0469f50df1e9df19dae6423953ec89c2ec6690e0ff1421d90"
+  },
+  "ipkSize": 7700
+}

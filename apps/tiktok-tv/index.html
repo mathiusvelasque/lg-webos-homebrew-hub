@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TikTok TV Hub - LG webOS</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="shell">
+    <header class="header">
+      <div class="logo-wrap">
+        <div class="tiktok-badge">♪</div>
+        <div>
+          <h1>TikTok TV Hub</h1>
+          <p>Lanzador optimizado para LG webOS • Control remoto y Magic Remote</p>
+        </div>
+      </div>
+      <div id="auto-banner" class="auto-banner hidden"></div>
+    </header>
+
+    <main class="grid">
+      <button class="focusable tile primary" data-url="https://www.tiktok.com/foryou" data-key="foryou">
+        <span class="pill">RECOMENDADO</span>
+        <strong>Para Ti (Feed Principal)</strong>
+        <small>Abre tu feed de videos verticales. Usa ▲ y ▼ para cambiar de video.</small>
+      </button>
+
+      <button class="focusable tile" data-url="https://www.tiktok.com/explore" data-key="explore">
+        <span class="pill cyan">DESCUBRIR</span>
+        <strong>Explorar Tendencias</strong>
+        <small>Videos populares por categoría sin necesidad de iniciar sesión.</small>
+      </button>
+
+      <button class="focusable tile" data-url="https://www.tiktok.com/live" data-key="live">
+        <span class="pill pink">EN VIVO</span>
+        <strong>TikTok LIVE</strong>
+        <small>Transmisiones en directo desde tu televisor.</small>
+      </button>
+
+      <button class="focusable tile" data-url="https://www.tiktok.com/login" data-key="login">
+        <span class="pill">CUENTA</span>
+        <strong>Iniciar Sesión (QR)</strong>
+        <small>Inicia sesión escaneando el código QR con la app de TikTok de tu celular.</small>
+      </button>
+    </main>
+
+    <footer class="footer">
+      <button id="toggle-autolaunch" class="focusable toggle-btn">
+        Auto-abrir "Para Ti" al iniciar: <strong id="auto-state">Desactivado</strong>
+      </button>
+      <div class="tips">▲▼◄► Mover • OK Abrir • En TikTok usa ▲/▼ para siguiente video</div>
+    </footer>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+{
+  "id": "com.mathius.plutotv",
+  "version": "1.0.0",
+  "vendor": "mathiusvelasque",
+  "type": "web",
+  "main": "index.html",
+  "title": "Pluto TV Hub",
+  "appDescription": "Pluto TV para LG webOS: acceso directo por región (LatAm, España, USA) y reproductor IPTV M3U integrado.",
+  "icon": "icon.png",
+  "largeIcon": "largeIcon.png",
+  "bgColor": "#0b0d14",
+  "iconColor": "#facc15",
+  "resolution": "1920x1080",
+  "disableBackHistoryAPI": true,
+  "handlesRelaunch": false
+}
